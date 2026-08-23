@@ -1,4 +1,5 @@
 # Ebokio Writing Studio
+<img width="2752" height="1536" alt="introducing studio" src="https://github.com/user-attachments/assets/bc00adb5-2d23-467d-b947-c15a9d27189e" />
 
 **The Windows app for [publishing.ebokio.com](https://publishing.ebokio.com)** — your writing room on your own disk. Plan and write your book offline, with the story bible, outline, maps, timeline, goals and cover studio; everything posts to your Ebokio account the moment you're back online.
 
