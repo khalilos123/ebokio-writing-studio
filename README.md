@@ -10,7 +10,7 @@ Free with any Ebokio account. AI features (Muse, portraits, cover tools) run on 
 **[publishing.ebokio.com/download](https://publishing.ebokio.com/download)** — the download page shows the current version, its SHA-256, and the walkthrough for Windows SmartScreen (the installer is not yet code-signed, so Windows shows "Windows protected your PC" → *More info* → *Run anyway*).
 
 <!-- latest-edition -->
-Latest edition: **0.2.0** — [Ebokio-Writing-Studio-Setup-0.2.0.exe](https://github.com/khalilos123/ebokio-writing-studio/releases/download/v0.2.0/Ebokio-Writing-Studio-Setup-0.2.0.exe) · [release notes](https://github.com/khalilos123/ebokio-writing-studio/releases/tag/v0.2.0) · SHA-256 `ce59e83c7303dc37c4c6b75f69a3e6ad96b27aa4ac7fab120040f2949720d141`
+Latest edition: **0.2.1** — [Ebokio-Writing-Studio-Setup-0.2.1.exe](https://github.com/khalilos123/ebokio-writing-studio/releases/download/v0.2.1/Ebokio-Writing-Studio-Setup-0.2.1.exe) · [release notes](https://github.com/khalilos123/ebokio-writing-studio/releases/tag/v0.2.1) · SHA-256 `f0784b412f7c03b1cef81260b7b68ac38b1b6c90fe284855aca95a341b3674f2`
 <!-- /latest-edition -->
 
 Requirements: Windows 10 or 11, 64-bit.
